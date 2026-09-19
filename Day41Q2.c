@@ -1,0 +1,23 @@
+/*Q82 (Strings)
+Print each character of a string on a new line.
+Show Sample Test Cases
+Input 1:
+Hi
+Output 1:
+H
+i
+*/
+#include <stdio.h>
+
+int main() {
+    char str[256];
+    int i = 0;
+
+    if (fgets(str, sizeof(str), stdin) != NULL) {
+        while (str[i] != '\0' && str[i] != '\n') {
+            printf("%c\n", str[i]);
+            i++;
+        }
+    }
+    return 0;
+}
